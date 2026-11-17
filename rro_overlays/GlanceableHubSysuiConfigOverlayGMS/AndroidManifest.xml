@@ -4,8 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          package="com.google.android.overlay.glanceablehubsettings">
-    <overlay android:targetPackage="com.android.settings"
+          package="com.google.android.systemui.overlay.glanceablehubconfig_gms">
+    <overlay android:targetPackage="com.android.systemui"
              android:isStatic="true"
-             android:priority="1" />
+             android:priority="2" />
 </manifest>
