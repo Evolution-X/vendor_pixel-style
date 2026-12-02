@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="personal_context_title">Magic Cue</string>
+    <string name="personal_context_dashboard_title">Magic Cue</string>
 </resources>
