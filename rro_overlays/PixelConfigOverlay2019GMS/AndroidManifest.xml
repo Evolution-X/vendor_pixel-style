@@ -2,5 +2,5 @@
     package="com.google.android.overlay.pixelconfig2019_gms">
     <overlay android:targetPackage="android"
                    android:isStatic="true"
-                   android:priority="6"/>
+                   android:priority="7"/>
 </manifest>
