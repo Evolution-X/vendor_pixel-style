@@ -4,6 +4,8 @@
     <string name="android_upgrading_title">Pixel is updating…</string>
     <string name="config_ambientContextEventArrayExtraKey">EVENT_ARRAY</string>
     <string name="config_ambientContextPackageNameExtraKey">PACKAGE_NAME</string>
+    <string name="config_appLockHelpLink">https://support.google.com/android?p=app_lock</string>
+    <string name="config_brightnessCappingAccessPackage">com.google.android.apps.turbo</string>
     <string name="config_defaultAmbientContextConsentComponent">com.google.android.as/com.google.android.apps.miphone.aiai.ambientcontext.ui.ConsentActivity</string>
     <string name="config_defaultAmbientContextDetectionService">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiAmbientContextDetectionService</string>
     <string name="config_defaultAppPredictionService">com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiPredictionService</string>
@@ -19,6 +21,7 @@
     <string name="config_defaultContextualSearchPackageName">com.google.android.googlequicksearchbox</string>
     <string name="config_defaultDndAccessPackages">com.google.android.GoogleCamera:com.google.android.gms:com.google.intelligence.sense:com.google.android.settings.intelligence:com.google.android.apps.wellbeing:com.google.android.apps.safetyhub:com.google.android.dialer:com.google.android.apps.diagnosticstool</string>
     <string name="config_defaultFieldClassificationService">com.google.android.as/com.google.android.apps.miphone.aiai.app.AutofillFieldClassificationService</string>
+    <string name="config_defaultGatewayInferenceService">com.google.android.aicore/com.google.android.apps.aicore.service.AiCoreNonIsolatedInferenceService</string>
     <string name="config_defaultListenerAccessPackages">com.google.android.apps.nexuslauncher:com.google.android.setupwizard:com.google.android.apps.pixelmigrate:com.google.android.as:com.google.android.projection.gearhead:com.google.pixel.exo:com.google.android.odad</string>
     <!--<string name="config_defaultModuleMetadataProvider">com.google.android.modulemetadata</string>-->
     <string name="config_defaultMusicRecognitionService">com.google.android.googlequicksearchbox/com.google.android.apps.search.soundsearch.service.SoundSearchService</string>
@@ -52,6 +55,7 @@
     <string name="config_retailDemoPackage">com.google.android.retaildemo</string>
     <string name="config_retailDemoPackageSignature">6547c73dee150c103980bfdffe55cc9a011d785dd694a5f99afd8205bcaf1f80</string>
     <string name="config_secondaryHomePackage">com.google.android.apps.nexuslauncher</string>
+    <string name="config_setupWizardAssistiveOptionsActivity">com.google.android.pixel.setupwizard/.ASSISTIVE_OPTIONS</string>
     <string name="config_systemAmbientAudioIntelligence">com.google.android.as</string>
     <string name="config_systemAppProtectionService">com.google.android.odad</string>
     <string name="config_systemAudioIntelligence">com.google.android.as</string>

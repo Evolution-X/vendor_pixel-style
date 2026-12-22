@@ -8,6 +8,9 @@
         <item>com.android.settings</item>
         <item>com.google.android.permissioncontroller</item>
         <item>com.google.android.apps.wellbeing</item>
+        <item>com.google.android.gms</item>
+        <item>com.google.android.apps.pixel.support</item>
+        <item>com.google.android.apps.nexuslauncher</item>
     </string-array>
     <string-array name="config_backupHealthConnectDataAndSettingsKnownSigners">
         <item>4F59009D33D5B8C60E4B14623A771EBA08E5C02D2F0A124DE8D184AA9DAF00B4</item>
@@ -20,6 +23,7 @@
     </string-array>
     <string-array name="config_companionDevicePackages">
         <item>com.google.android.apps.wear.companion</item>
+        <item>com.google.android.glasses.companion</item>
     </string-array>
     <string-array name="config_defaultAppFunctionAgentAllowlist">
         <item>com.google.android.googlequicksearchbox</item>
@@ -127,13 +131,16 @@
     </string-array>
     <string-array name="vendor_disallowed_apps_managed_device">
         <item>com.google.android.apps.healthdata</item>
+        <item>com.android.contacts</item>
     </string-array>
     <string-array name="vendor_disallowed_apps_managed_profile">
         <item>com.google.android.apps.healthdata</item>
         <item>com.google.android.apps.stargate</item>
+        <item>com.android.contacts</item>
     </string-array>
     <string-array name="vendor_disallowed_apps_managed_user">
         <item>com.google.android.apps.healthdata</item>
+        <item>com.android.contacts</item>
     </string-array>
     <string-array name="vendor_required_apps_managed_device">
         <item>com.android.vending</item>
