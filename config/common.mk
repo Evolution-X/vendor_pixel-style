@@ -50,6 +50,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.feature.default_locale_enhancement_enabled=true \
     setupwizard.feature.device_info_icon_enabled=true \
     setupwizard.feature.provisioning_profile_mode=true \
+    setupwizard.feature.enable_delightful_setup=true \
     setupwizard.feature.enable_gil= \
     setupwizard.feature.enable_gil_logging=true \
     setupwizard.feature.enable_minors_setup_flow=true \
@@ -58,13 +59,21 @@ PRODUCT_PRODUCT_PROPERTIES += \
     setupwizard.feature.enhanced_setup_design_metrics=true \
     setupwizard.feature.is_suw_onboarding_contract_enabled=true \
     setupwizard.feature.joined_up_loading=true \
-    setupwizard.feature.locale_agnostic_enabled=true
+    setupwizard.feature.locale_agnostic_enabled=true \
+    setupwizard.feature.osmigration=true
 
 ifeq ($(PRODUCT_CHARACTERISTICS),tablet)
 PRODUCT_PRODUCT_PROPERTIES += ro.setupwizard.rotation_locked=false
 else
 PRODUCT_PRODUCT_PROPERTIES += ro.setupwizard.rotation_locked=true
 endif
+
+# Android Device Policy
+PRODUCT_PRODUCT_PROPERTIES += \
+    aoj.feature.contract=true \
+    aoj.feature.dimension_logging= \
+    aoj.feature.node_logging=true \
+    aoj.feature.ui_logging=
 
 # StorageManager configuration
 PRODUCT_PRODUCT_PROPERTIES += \
