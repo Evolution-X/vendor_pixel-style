@@ -13,7 +13,6 @@
     <string-array name="config_listenerHintsExemptPackages">
         <item>com.google.android.soundpicker</item>
     </string-array>
-    <array name="config_notificationMsgPkgsAllowedAsConvos" />
     <string-array name="config_packagesExemptFromSuspension">
         <item>com.google.android.apps.wellbeing</item>
         <item>com.android.vending</item>
@@ -32,9 +31,6 @@
     </string-array>
     <string-array name="config_profcollectOnCameraOpenedSkipPackages">
         <item>com.google.android.as</item>
-    </string-array>
-    <string-array name="config_rawContactsEligibleDefaultAccountTypes">
-        <item>com.google</item>
     </string-array>
     <string-array name="config_setContactsDefaultAccountKnownSigners">
         <item>F0FD6C5B410F25CB25C3B53346C8972FAE30F8EE7411DF910480AD6B2D60DB83</item>

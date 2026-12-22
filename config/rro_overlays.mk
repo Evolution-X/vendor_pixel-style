@@ -27,7 +27,6 @@ PRODUCT_PACKAGES += \
     GoogleConfigOverlayGMS \
     GoogleDeviceLockControllerOverlay \
     GoogleHealthConnectOverlay \
-    GooglePermissionControllerOverlay \
     GooglePermissionControllerSafetyCenterOverlayGMS \
     GoogleWebViewOverlay \
     IdentityCheckSettingsOverlay \
